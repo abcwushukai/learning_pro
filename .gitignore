@@ -1,0 +1,36 @@
+# C 语言编译产物
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dylib
+
+# 可执行文件（无扩展名）
+*_demo
+*_test
+person_demo
+hello
+
+# 调试文件
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.bak
+*.log
