@@ -60,8 +60,8 @@ void Person_destroy(Person* self) {
 }
 
 // ============ Getter 方法 ============
-
 const char* Person_getName(const Person* self) {
+
     if (self == NULL) {
         return NULL;
     }

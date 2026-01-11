@@ -7,14 +7,16 @@
 #include "person.h"
 #include <stdio.h>
 
-int main() {
+int main()
+{
     printf("========== C 语言 OOP 演示：Person 类 ==========\n\n");
 
     // ===== 1. 创建对象（类似 new Person()） =====
-    Person* p1 = Person_create("张三", 25);
-    Person* p2 = Person_create("李四", 30);
+    Person *p1 = Person_create("张三", 25);
+    Person *p2 = Person_create("李四", 30);
 
-    if (p1 == NULL || p2 == NULL) {
+    if (p1 == NULL || p2 == NULL)
+    {
         fprintf(stderr, "对象创建失败！\n");
         return 1;
     }

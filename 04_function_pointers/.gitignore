@@ -1,0 +1,28 @@
+# 编译产物
+*.o
+*.out
+func_ptr_demo
+callback_demo
+polymorphism_demo
+
+# 练习编译产物
+exercise/exercise1
+exercise/exercise2
+exercise/exercise3
+exercise/exercise4
+exercise/exercise5
+exercise/exercise6
+exercise/exercise7
+exercise/*.o
+
+# macOS
+.DS_Store
+
+# 调试文件
+*.dSYM/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*~
